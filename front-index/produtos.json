@@ -1,5 +1,19 @@
 [
   {
+    "codigo": "4",
+    "nome": "BALDE DE 60L",
+    "categoria": "-",
+    "preco": 69.99,
+    "estoque": 1.0
+  },
+  {
+    "codigo": "5",
+    "nome": "BALDE DE 97L",
+    "categoria": "-",
+    "preco": 98.5,
+    "estoque": 1.0
+  },
+  {
     "codigo": "14",
     "nome": "LIXEIRA DE PLASTICO 5,5L COM TAMPA",
     "categoria": "-",
@@ -25,7 +39,7 @@
     "nome": "PRENDEDOR DE PLASTICO 50 PEÇAS 5CM COLORIDO",
     "categoria": "-",
     "preco": 13.99,
-    "estoque": 2.0
+    "estoque": 7.0
   },
   {
     "codigo": "18",
@@ -77,6 +91,13 @@
     "estoque": 1.0
   },
   {
+    "codigo": "44",
+    "nome": "LIXEIRA 84L",
+    "categoria": "-",
+    "preco": 98.0,
+    "estoque": 1.0
+  },
+  {
     "codigo": "53",
     "nome": "KIT TESOURA DE PLASTICO 3 PEÇAS",
     "categoria": "-",
@@ -102,7 +123,14 @@
     "nome": "FITA ADESIVA DUPLA FACE 12X30M",
     "categoria": "-",
     "preco": 10.99,
-    "estoque": 0.0
+    "estoque": 5.0
+  },
+  {
+    "codigo": "005",
+    "nome": "KIT AFINETES C/135UN TOPMIX",
+    "categoria": "UTENSILIOS",
+    "preco": 11.0,
+    "estoque": 2.0
   },
   {
     "codigo": "035",
@@ -123,7 +151,7 @@
     "nome": "PRENDEDOR DE ROUPA C/12 PÇS PRENDE MAIS",
     "categoria": "UTENSILIOS",
     "preco": 8.5,
-    "estoque": -5.0
+    "estoque": 5.0
   },
   {
     "codigo": "101",
@@ -158,7 +186,7 @@
     "nome": "SACOLA KRAFT GG 1UN  30X20X36CM",
     "categoria": "Embalagem",
     "preco": 2.5,
-    "estoque": 20.0
+    "estoque": 14.0
   },
   {
     "codigo": "109",
@@ -207,7 +235,7 @@
     "nome": "SUPER PÁ C/CABO ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 19.99,
-    "estoque": 17.0
+    "estoque": 15.0
   },
   {
     "codigo": "127",
@@ -263,7 +291,7 @@
     "nome": "SABONETE LIQ. CREMOSO ERVA DOCE 5L  SOFT PLUS TRILHA",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 27.99,
-    "estoque": 16.0
+    "estoque": 15.0
   },
   {
     "codigo": "144",
@@ -347,7 +375,7 @@
     "nome": "COPO TERMICO 180ML C/20UN TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 5.99,
-    "estoque": 75.0
+    "estoque": 72.0
   },
   {
     "codigo": "189",
@@ -434,6 +462,13 @@
     "estoque": -4.0
   },
   {
+    "codigo": "241",
+    "nome": "ESPREMEDOR DE LIMAO IN0X 20CM",
+    "categoria": "ALIMENTO/GENERO ALIMENTICIO",
+    "preco": 17.99,
+    "estoque": 2.0
+  },
+  {
     "codigo": "253",
     "nome": "REMOVEDOR TRADICIONAL  BUFALO 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
@@ -473,7 +508,7 @@
     "nome": "DESINFETANTE FLOR DE LARANJEIRA 2L SANOL",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.99,
-    "estoque": 6.0
+    "estoque": 5.0
   },
   {
     "codigo": "272",
@@ -491,7 +526,7 @@
   },
   {
     "codigo": "277",
-    "nome": "CARRINHO DE COMPRA 96CM AZUL",
+    "nome": "CARRINHO DE COMPRA 96CM",
     "categoria": "UTENSILIOS",
     "preco": 63.99,
     "estoque": 0.0
@@ -515,7 +550,7 @@
     "nome": "ESPONJA MULTIUSO C/4UN ALKLIN",
     "categoria": "UTENSILIOS",
     "preco": 3.99,
-    "estoque": 307.0
+    "estoque": 306.0
   },
   {
     "codigo": "292",
@@ -585,7 +620,7 @@
     "nome": "PANO PANOTEK  REUTILIZAVEL C/40UN ALKIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.0,
-    "estoque": 35.0
+    "estoque": 33.0
   },
   {
     "codigo": "312",
@@ -774,7 +809,7 @@
     "nome": "ESPONJA SALVA UNHA ALCKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 1.99,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "361",
@@ -837,14 +872,14 @@
     "nome": "PANO DE CHAO XADREZ 45CMX68CM SOUZA BR2",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 155.0
+    "estoque": 146.0
   },
   {
     "codigo": "390",
     "nome": "PANO DE CHAO BRANCO ALVEJADO 45CMX69CM SOUZA PPR28",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 6.99,
-    "estoque": 146.0
+    "estoque": 145.0
   },
   {
     "codigo": "391",
@@ -963,7 +998,7 @@
     "nome": "COLHER DE SOPA BRANCA C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 10.5,
-    "estoque": 39.0
+    "estoque": 38.0
   },
   {
     "codigo": "422",
@@ -1097,6 +1132,13 @@
     "categoria": "DESCARTAVEIS",
     "preco": 21.99,
     "estoque": 31.0
+  },
+  {
+    "codigo": "449",
+    "nome": "DESCASCADOR P/LEGUMES DE INOX CLINK",
+    "categoria": "ALIMENTO/GENERO ALIMENTICIO",
+    "preco": 11.5,
+    "estoque": 1.0
   },
   {
     "codigo": "453",
@@ -1299,7 +1341,7 @@
     "nome": "BORRIFADOR 550ML CORDINJET",
     "categoria": "UTENSILIOS",
     "preco": 7.99,
-    "estoque": -7.0
+    "estoque": -8.0
   },
   {
     "codigo": "546",
@@ -1506,10 +1548,10 @@
   },
   {
     "codigo": "608",
-    "nome": "GUARDA CHUVA MANUAL",
+    "nome": "GUARDA CHUVA AUTOMATICO 117CM",
     "categoria": "UTENSILIOS",
-    "preco": 27.99,
-    "estoque": 0.0
+    "preco": 30.5,
+    "estoque": -2.0
   },
   {
     "codigo": "609",
@@ -1950,7 +1992,7 @@
     "nome": "ESPUMA DESENGORDURANTE 300ML SPRAY SUPER DOM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 22.5,
-    "estoque": 5.0
+    "estoque": 4.0
   },
   {
     "codigo": "768",
@@ -2167,7 +2209,7 @@
     "nome": "CALÇA P/PORTA C/2UN  MAXXIMO",
     "categoria": "Outras",
     "preco": 5.99,
-    "estoque": 0.0
+    "estoque": 5.0
   },
   {
     "codigo": "839",
@@ -2342,14 +2384,14 @@
     "nome": "COPO DESCARTAVEL 180ML PS C/100UN GLIGHT",
     "categoria": "DESCARTAVEIS",
     "preco": 5.99,
-    "estoque": 55.0
+    "estoque": 54.0
   },
   {
     "codigo": "902",
     "nome": "COPO DESCARTAVEL TRANSPARENTE 300ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 14.99,
-    "estoque": 46.0
+    "estoque": 42.0
   },
   {
     "codigo": "903",
@@ -2776,14 +2818,14 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 312.0
+    "estoque": 311.0
   },
   {
     "codigo": "1053",
     "nome": "SACOS P/LIXO 90X100 100L P8 C/10UN PRETO",
     "categoria": "SACO LIXO",
     "preco": 13.5,
-    "estoque": 266.0
+    "estoque": 265.0
   },
   {
     "codigo": "1055",
@@ -2951,7 +2993,7 @@
     "nome": "MARMITEX DE ISOPOR 500ML C/10UN TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 5.99,
-    "estoque": 90.0
+    "estoque": 87.0
   },
   {
     "codigo": "1145",
@@ -3035,7 +3077,7 @@
     "nome": "FITA ADESIVA POLIPROPILENO TRANSPARENTE 48MMX40M TECTAPE",
     "categoria": "PAPELARIA",
     "preco": 4.99,
-    "estoque": 67.0
+    "estoque": 66.0
   },
   {
     "codigo": "1168",
@@ -3070,7 +3112,7 @@
     "nome": "MARMITEX DE ISOPOR N8 750ML  C/10UN TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 7.0,
-    "estoque": 85.0
+    "estoque": 83.0
   },
   {
     "codigo": "1182",
@@ -3210,7 +3252,7 @@
     "nome": "PAPEL HIGIENICO BRANCO  EUROPEL 08 ROLOS - 150m",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 35.5,
-    "estoque": 16.0
+    "estoque": 15.0
   },
   {
     "codigo": "1290",
@@ -3364,7 +3406,7 @@
     "nome": "TOALHA INTERFOLHA BRANCA (VERDE) C/1000UN ISAPEL",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 16.0,
-    "estoque": 150.0
+    "estoque": 148.0
   },
   {
     "codigo": "1331",
@@ -3378,7 +3420,7 @@
     "nome": "TOALHA INTERFOLHA (OURO) CELULOSE ISAPEL C/1000UN",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 23.0,
-    "estoque": 108.0
+    "estoque": 107.0
   },
   {
     "codigo": "1341",
@@ -3581,7 +3623,7 @@
     "nome": "BORRIFADOR UNILUK 500ML C/ BICO ABRE-FECH",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.99,
-    "estoque": -18.0
+    "estoque": -19.0
   },
   {
     "codigo": "1463",
@@ -3721,7 +3763,7 @@
     "nome": "PANO DE PRATO BRANCO/ESTAMPADO TATI/NACIONAL 66X38CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.5,
-    "estoque": 245.0
+    "estoque": 230.0
   },
   {
     "codigo": "1530",
@@ -3861,7 +3903,7 @@
     "nome": "HAMBURGUEIRA BH01 C/100UN BOM APETITE",
     "categoria": "Embalagem",
     "preco": 27.0,
-    "estoque": 12.0
+    "estoque": 10.0
   },
   {
     "codigo": "1666",
@@ -3931,7 +3973,7 @@
     "nome": "SACOLA PRETA 1KG 30X40",
     "categoria": "Embalagem",
     "preco": 19.99,
-    "estoque": -17.0
+    "estoque": -19.0
   },
   {
     "codigo": "1719",
@@ -3952,7 +3994,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 4L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 5.99,
-    "estoque": 14.0
+    "estoque": 5.0
   },
   {
     "codigo": "1755",
@@ -4232,7 +4274,7 @@
     "nome": "CUMBUCA C/TAMPA 500ML C/10UN BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 52.0
+    "estoque": 51.0
   },
   {
     "codigo": "1932",
@@ -4253,7 +4295,7 @@
     "nome": "BANDEJA BF03 FUNDA C/100UN 235X180X33MM BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 35.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "1937",
@@ -4274,14 +4316,14 @@
     "nome": "BR03 C/10UN 235X18X16MM",
     "categoria": "Embalagem",
     "preco": 3.5,
-    "estoque": 19.0
+    "estoque": 18.0
   },
   {
     "codigo": "1940",
     "nome": "BANDEJA BF03 FUNDA C/10UN BOM APETITE",
     "categoria": "Embalagem",
     "preco": 5.0,
-    "estoque": -37.0
+    "estoque": -40.0
   },
   {
     "codigo": "1944",
@@ -4414,14 +4456,14 @@
     "nome": "TOUCAS DESCARTAVEIS C/100UN 45X50CM BOMPACK",
     "categoria": "DESCARTAVEIS",
     "preco": 13.5,
-    "estoque": 33.0
+    "estoque": 32.0
   },
   {
     "codigo": "2064",
     "nome": "TAMPA PARA ASSADEIRA OVAL  4L PRA VIAGEMS",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 50.0
+    "estoque": 41.0
   },
   {
     "codigo": "2065",
@@ -4512,7 +4554,7 @@
     "nome": "SACO SOS M PARDO C/50UN 19X12X26 PLUMA",
     "categoria": "Embalagem",
     "preco": 29.99,
-    "estoque": 72.0
+    "estoque": 71.0
   },
   {
     "codigo": "2096",
@@ -4554,7 +4596,7 @@
     "nome": "SACOLA BRANCA 1KG 45x60",
     "categoria": "SACO LIXO",
     "preco": 20.5,
-    "estoque": 9.0
+    "estoque": 5.0
   },
   {
     "codigo": "2105",
@@ -4694,7 +4736,14 @@
     "nome": "GANCHOS C/3UN INOVA",
     "categoria": "UTENSILIOS",
     "preco": 8.5,
-    "estoque": -7.0
+    "estoque": 3.0
+  },
+  {
+    "codigo": "2272",
+    "nome": "GANCHOS C/3UN INOVA",
+    "categoria": "UTENSILIOS",
+    "preco": 8.5,
+    "estoque": 1.0
   },
   {
     "codigo": "2278",
@@ -4757,7 +4806,7 @@
     "nome": "BORRIFADOR 400ML  VERDE CORDINJET",
     "categoria": "UTENSILIOS",
     "preco": 7.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "2309",
@@ -4848,7 +4897,7 @@
     "nome": "BLOCO  PARA CAIXA  ACOPLADA FLORAL/LAV. 50G AZULIM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.5,
-    "estoque": 19.0
+    "estoque": 16.0
   },
   {
     "codigo": "2382",
@@ -4967,7 +5016,7 @@
     "nome": "POTE TERMICO 360ML C/25UN ULTRA",
     "categoria": "DESCARTAVEIS",
     "preco": 15.99,
-    "estoque": 136.0
+    "estoque": 135.0
   },
   {
     "codigo": "2457",
@@ -5072,7 +5121,7 @@
     "nome": "ESPONJA  ANTIRISCO C/4UN ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.0,
-    "estoque": 73.0
+    "estoque": 72.0
   },
   {
     "codigo": "2599",
@@ -5247,7 +5296,7 @@
     "nome": "GARFO REFEICAO BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 21.0
+    "estoque": 19.0
   },
   {
     "codigo": "2789",
@@ -5303,7 +5352,7 @@
     "nome": "DISP. INTRFOLHA EXACCTA PLUS SUST. BRANCO TRILHA",
     "categoria": "DESCARTAVEIS",
     "preco": 32.99,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "2821",
@@ -5380,7 +5429,7 @@
     "nome": "D650 DOCE QUADRADO 200ML C/10UN CRISTAL",
     "categoria": "DESCARTAVEIS",
     "preco": 5.0,
-    "estoque": 173.0
+    "estoque": 168.0
   },
   {
     "codigo": "2837",
@@ -5667,7 +5716,7 @@
     "nome": "COPO DESCARTAVEL 180ML PS C/100UN FASTCUP",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 172.0
+    "estoque": 170.0
   },
   {
     "codigo": "2995",
@@ -5695,7 +5744,7 @@
     "nome": "SACO ZIP N03 07x12CM C/100UN  ARMAZEM",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "2999",
@@ -6052,7 +6101,7 @@
     "nome": "PACK LIXO PIA E BANHEIRO BIO CHA BRANCO C/80UN",
     "categoria": "SACO LIXO",
     "preco": 13.99,
-    "estoque": 11.0
+    "estoque": 10.0
   },
   {
     "codigo": "3148",
@@ -6185,7 +6234,7 @@
     "nome": "PANO PARA PISO MICROFIIBRAS COLORS 48X70CM ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.5,
-    "estoque": 28.0
+    "estoque": 27.0
   },
   {
     "codigo": "3191",
@@ -6437,7 +6486,7 @@
     "nome": "LIMPADOR CONCENTRADO FLOR DE LARANJEIRA 120ML SANOL",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.99,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "3978",
@@ -6472,7 +6521,7 @@
     "nome": "LIMPADOR CONCENTRADO ROUPA LAVADA 120ML SANOL",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.99,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "3983",
@@ -6514,7 +6563,7 @@
     "nome": "PANOS DE MICROFIBRAS C/3UN ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.99,
-    "estoque": 53.0
+    "estoque": 51.0
   },
   {
     "codigo": "3995",
@@ -6591,7 +6640,7 @@
     "nome": "BOBINA PICOTADA 25X35  C/550UN (1.75KG) SOLDA FUNDO",
     "categoria": "Embalagem",
     "preco": 58.99,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "4008",
@@ -6627,6 +6676,13 @@
     "categoria": "Embalagem",
     "preco": 7.5,
     "estoque": -14.0
+  },
+  {
+    "codigo": "4109",
+    "nome": "PROTETOR DE BORRACHA  ADESIVO CLINK",
+    "categoria": "UTENSILIOS",
+    "preco": 8.0,
+    "estoque": 5.0
   },
   {
     "codigo": "4111",
@@ -6832,11 +6888,18 @@
     "estoque": -5.0
   },
   {
+    "codigo": "5644",
+    "nome": "TESOURA MULTIUSO  6,5 GIFT",
+    "categoria": "UTENSILIOS",
+    "preco": 7.5,
+    "estoque": 2.0
+  },
+  {
     "codigo": "5691",
     "nome": "REMOVEDOR SUPREMA CHA BRANCO 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.5,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "5692",
@@ -7053,7 +7116,7 @@
     "nome": "PALITO DENTAL C/200UN FIAT LUX",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 2.25,
-    "estoque": 25.0
+    "estoque": 24.0
   },
   {
     "codigo": "7012",
@@ -7088,7 +7151,7 @@
     "nome": "GUARDANAPO TV 14X13CM 500G",
     "categoria": "DESCARTAVEIS",
     "preco": 15.5,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "7212",
@@ -7214,6 +7277,20 @@
     "nome": "ESPONJA  DE BANHO",
     "categoria": "-",
     "preco": 4.99,
+    "estoque": 2.0
+  },
+  {
+    "codigo": "7652",
+    "nome": "ESCOVA DE BANHO C/ESPONJA",
+    "categoria": "PRODUTO DE LIMPEZA",
+    "preco": 13.99,
+    "estoque": 2.0
+  },
+  {
+    "codigo": "7653",
+    "nome": "ESCOVA LIMPEZA DE GARRAFA C/2UN",
+    "categoria": "-",
+    "preco": 13.99,
     "estoque": 2.0
   },
   {
@@ -7347,7 +7424,7 @@
     "nome": "DIFUSOR DE AROMAS CHA BRANCA 250ML SENALAR",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 18.0,
-    "estoque": 7.0
+    "estoque": 6.0
   },
   {
     "codigo": "7905",
@@ -7470,17 +7547,10 @@
   },
   {
     "codigo": "7975",
-    "nome": "AROMATIZADOR LAVANDA 250ML  ALOP",
+    "nome": "AROMATIZADOR SPRAY 250ML  ALOP",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 12.5,
     "estoque": 0.0
-  },
-  {
-    "codigo": "7976",
-    "nome": "AROMATIZADOR FLOR DE LARANJEIRA 250ML  ALOP",
-    "categoria": "PRODUTO DE HIGIENE",
-    "preco": 12.5,
-    "estoque": 1.0
   },
   {
     "codigo": "7978",
@@ -7732,7 +7802,7 @@
     "nome": "COPO DESCARTAVEL 500ML C/50UN ULTRA",
     "categoria": "DESCARTAVEIS",
     "preco": 12.99,
-    "estoque": 52.0
+    "estoque": 51.0
   },
   {
     "codigo": "9011",
@@ -7768,6 +7838,13 @@
     "categoria": "UTENSILIOS",
     "preco": 8.99,
     "estoque": 0.0
+  },
+  {
+    "codigo": "9042",
+    "nome": "FITA P/ARCO BE BEIXIGA 5M C/1UN",
+    "categoria": "Embalagem",
+    "preco": 9.99,
+    "estoque": 2.0
   },
   {
     "codigo": "9043",
@@ -7889,6 +7966,13 @@
     "estoque": 2.0
   },
   {
+    "codigo": "9896",
+    "nome": "ORGANIZADOR DE MESA 9,5CM",
+    "categoria": "UTENSILIOS",
+    "preco": 7.99,
+    "estoque": 3.0
+  },
+  {
     "codigo": "9909",
     "nome": "ENFEITE PLACA E BONECO 18CM NATAL",
     "categoria": "-",
@@ -7928,7 +8012,7 @@
     "nome": "SACOS PLASTICO PEBD 25X35X0,06 200G HELVIPACK",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": -23.0
+    "estoque": -24.0
   },
   {
     "codigo": "10887",
@@ -7942,7 +8026,7 @@
     "nome": "PANO MULTIUSO AZUL C/50 PANOS 30CMX25CM MR. PLUS TALGE",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 17.0,
-    "estoque": 64.0
+    "estoque": 63.0
   },
   {
     "codigo": "11177",
@@ -8211,6 +8295,13 @@
     "estoque": 1.0
   },
   {
+    "codigo": "27221",
+    "nome": "CANETA HEX PACOTE 3 UNIDADES",
+    "categoria": "-",
+    "preco": 3.99,
+    "estoque": 24.0
+  },
+  {
     "codigo": "28366",
     "nome": "TAMPA P/ POTE TERMICO 360/480/720ML C/50UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
@@ -8300,6 +8391,13 @@
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 18.99,
     "estoque": 1.0
+  },
+  {
+    "codigo": "31419",
+    "nome": "ODORIZADOR DE TECIDOS LIMÃO SICILIANO 500ML",
+    "categoria": "PRODUTO DE LIMPEZA",
+    "preco": 18.99,
+    "estoque": 0.0
   },
   {
     "codigo": "31644",
@@ -8677,7 +8775,7 @@
     "nome": "SACO PRA LIXO REFORÇADO  200L  C/10 PRETO",
     "categoria": "SACO LIXO",
     "preco": 21.0,
-    "estoque": 163.0
+    "estoque": 162.0
   },
   {
     "codigo": "72716",
@@ -8886,7 +8984,7 @@
     "codigo": "79099",
     "nome": "BALDE  PLAST 30L  ARQPLAST",
     "categoria": "PRODUTO DE HIGIENE",
-    "preco": 39.5,
+    "preco": 41.5,
     "estoque": -2.0
   },
   {
@@ -9524,7 +9622,7 @@
     "nome": "PILHA ALFACELL SUPER ALCALINA 2UNI (AA/LR6)",
     "categoria": "UTENSILIOS",
     "preco": 7.0,
-    "estoque": 16.0
+    "estoque": 14.0
   },
   {
     "codigo": "129086",
@@ -9545,7 +9643,7 @@
     "nome": "PRENDEDOR DE PLASTICO C/24UN",
     "categoria": "UTENSILIOS",
     "preco": 13.0,
-    "estoque": 0.0
+    "estoque": 4.0
   },
   {
     "codigo": "129091",
@@ -9605,7 +9703,7 @@
   },
   {
     "codigo": "129099",
-    "nome": "PROTETOT DE MOVEIS FELTRO C12UN 40MM",
+    "nome": "PROTETOR DE MOVEIS FELTRO C12UN 40MM",
     "categoria": "UTENSILIOS",
     "preco": 8.0,
     "estoque": -1.0
@@ -9770,6 +9868,13 @@
     "categoria": "DESCARTAVEIS",
     "preco": 30.49,
     "estoque": -1.0
+  },
+  {
+    "codigo": "5076514",
+    "nome": "LIXEIRA COM TAMPA 20L",
+    "categoria": "-",
+    "preco": 22.5,
+    "estoque": 2.0
   },
   {
     "codigo": "5574323",
@@ -9945,5 +10050,12 @@
     "categoria": "-",
     "preco": 35.99,
     "estoque": 1.0
+  },
+  {
+    "codigo": "7909875076514",
+    "nome": "VARAL DE CHÂO OSAKA COM ABAS",
+    "categoria": "-",
+    "preco": 115.0,
+    "estoque": 2.0
   }
 ]
