@@ -25,7 +25,7 @@
     "nome": "LIXEIRA DE PLASTICO 5,5L COM TAMPA",
     "categoria": "-",
     "preco": 20.0,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "15",
@@ -693,6 +693,13 @@
     "estoque": 7.0
   },
   {
+    "codigo": "321",
+    "nome": "BOLA MISTA 45 PÇS TUBO DECORADO",
+    "categoria": "-",
+    "preco": 42.99,
+    "estoque": 3.0
+  },
+  {
     "codigo": "330",
     "nome": "ESPONJA MAGICA LIMP. PESADO MAXCLEAN",
     "categoria": "PRODUTO DE LIMPEZA",
@@ -704,7 +711,7 @@
     "nome": "ESPONJA MAGICA LIMPEZA 3 PEÇAS MAXCLEAN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.5,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "333",
@@ -746,7 +753,7 @@
     "nome": "PERCABONATO  DE SODIO 1KG TUFF",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 39.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "342",
@@ -949,7 +956,7 @@
     "nome": "GARFO SOBREMESA BRANCO C/50UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 4.99,
-    "estoque": 41.0
+    "estoque": 40.0
   },
   {
     "codigo": "407",
@@ -1124,7 +1131,7 @@
     "nome": "POTE OVAL QUALITY LINE C/10UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 3.0,
-    "estoque": 67.0
+    "estoque": 65.0
   },
   {
     "codigo": "443",
@@ -1509,7 +1516,7 @@
     "nome": "FITILHO SINTETICO F-10  100G ARMAZEM",
     "categoria": "Embalagem",
     "preco": 3.5,
-    "estoque": 14.0
+    "estoque": 12.0
   },
   {
     "codigo": "577",
@@ -1929,7 +1936,7 @@
     "nome": "DESENGORDURANTE 500ML LIMPEZA PESADA AZULIM START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.99,
-    "estoque": 14.0
+    "estoque": 13.0
   },
   {
     "codigo": "735",
@@ -2181,7 +2188,7 @@
     "nome": "RALO P/PIA INOX 11,5CM TINGS",
     "categoria": "UTENSILIOS",
     "preco": 7.99,
-    "estoque": 8.0
+    "estoque": 7.0
   },
   {
     "codigo": "816",
@@ -2321,7 +2328,7 @@
     "nome": "COPO SUPREMO 200ML C/50UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 16.99,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "861",
@@ -2405,7 +2412,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 180ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 295.0
+    "estoque": 294.0
   },
   {
     "codigo": "897",
@@ -2433,7 +2440,7 @@
     "nome": "GUARDANAPO 30X31CM C/50UN LUXO PLUMA",
     "categoria": "DESCARTAVEIS",
     "preco": 3.9,
-    "estoque": 112.0
+    "estoque": 110.0
   },
   {
     "codigo": "901",
@@ -2895,7 +2902,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 304.0
+    "estoque": 303.0
   },
   {
     "codigo": "1053",
@@ -3063,7 +3070,7 @@
     "nome": "REFIL RODO ALUMINIO 60CM SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 6.0,
-    "estoque": 13.0
+    "estoque": 12.0
   },
   {
     "codigo": "1143",
@@ -3091,7 +3098,7 @@
     "nome": "FIBRA LIMP. PESADA 1UN 260X102MM BETTANIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.99,
-    "estoque": 29.0
+    "estoque": 28.0
   },
   {
     "codigo": "1149",
@@ -3231,7 +3238,7 @@
     "nome": "SACO P/ LIXO PRETO P6 40L C/100UN",
     "categoria": "SACO LIXO",
     "preco": 50.0,
-    "estoque": 55.0
+    "estoque": 54.0
   },
   {
     "codigo": "1199",
@@ -3322,7 +3329,7 @@
     "nome": "BOBINA PICOTADA 2,5KG C/500UN P/ ALIMENTOS 25X33 EXTRUSA",
     "categoria": "Embalagem",
     "preco": 25.0,
-    "estoque": 50.0
+    "estoque": 49.0
   },
   {
     "codigo": "1281",
@@ -3413,7 +3420,7 @@
     "nome": "TOP LIXO PIA E BANHEIRO BRANCO C/40UN PACK LIXO",
     "categoria": "SACO LIXO",
     "preco": 7.99,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "1315",
@@ -3581,7 +3588,7 @@
     "nome": "BH04 HOT DOG C/10UN BOM APETITE",
     "categoria": "Embalagem",
     "preco": 4.99,
-    "estoque": 12.0
+    "estoque": 11.0
   },
   {
     "codigo": "1363",
@@ -3735,7 +3742,7 @@
     "nome": "D50MA TORTA ALTA 1,7KG DONA RITA",
     "categoria": "Embalagem",
     "preco": 3.5,
-    "estoque": 34.0
+    "estoque": 33.0
   },
   {
     "codigo": "1475",
@@ -4232,7 +4239,7 @@
     "nome": "TOP LIXO BRANCO 30L C/30UN PACK LIXO",
     "categoria": "SACO LIXO",
     "preco": 15.99,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "1885",
@@ -5086,7 +5093,7 @@
     "nome": "LIMPA PISOS LAMINADOS LAVANDA 750ML AZULIM START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.5,
-    "estoque": 17.0
+    "estoque": 16.0
   },
   {
     "codigo": "2454",
@@ -5233,7 +5240,7 @@
     "nome": "G37MA TORTA ALTA 1,2KG 23CM GALVONOTECK",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 62.0
+    "estoque": 61.0
   },
   {
     "codigo": "2631",
@@ -5709,7 +5716,7 @@
     "nome": "PRATO QUADRADO 150MM BRANCO C/10UN",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 7.99,
-    "estoque": 46.0
+    "estoque": 43.0
   },
   {
     "codigo": "2939",
@@ -6087,7 +6094,7 @@
     "nome": "POTE E TAMPA REDONDO 500ML C/TAMPA C/24UN DANUBIO",
     "categoria": "DESCARTAVEIS",
     "preco": 23.99,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "3119",
@@ -6269,7 +6276,7 @@
     "nome": "FITA ADESIVA 3CMX2M TRANSP. INOVA",
     "categoria": "PAPELARIA",
     "preco": 7.99,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "3161",
@@ -6885,7 +6892,7 @@
     "nome": "FORMA P/PIZZA ANTIADERENTE 36CM TINGS",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 20.5,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "4644",
@@ -6906,7 +6913,7 @@
     "nome": "PRATO RASO 15CM GPACK",
     "categoria": "DESCARTAVEIS",
     "preco": 1.99,
-    "estoque": 93.0
+    "estoque": 88.0
   },
   {
     "codigo": "5012",
@@ -7165,7 +7172,7 @@
     "nome": "PANO MULTIUSO VERDE 28X50CM C/50UN INOVEN",
     "categoria": "-",
     "preco": 17.0,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "6544",
@@ -7305,7 +7312,7 @@
     "nome": "SABONETE LIQ. FRAGRANCIA ERVA DOCE 500ML  LAFEH",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.99,
-    "estoque": 23.0
+    "estoque": 22.0
   },
   {
     "codigo": "7288",
@@ -8236,7 +8243,7 @@
     "nome": "LIMPEZA PESADA SEM CABO SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 11.8,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "11537",
@@ -10239,5 +10246,12 @@
     "categoria": "-",
     "preco": 115.0,
     "estoque": 2.0
+  },
+  {
+    "codigo": "7909875076515",
+    "nome": "FORMA PARA CUPCAKE 26X19",
+    "categoria": "-",
+    "preco": 14.99,
+    "estoque": 5.0
   }
 ]
