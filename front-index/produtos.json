@@ -186,7 +186,7 @@
     "nome": "SACOLA KRAFT M 1UN 19X12X26CM",
     "categoria": "Embalagem",
     "preco": 1.55,
-    "estoque": -17.0
+    "estoque": -22.0
   },
   {
     "codigo": "104",
@@ -200,7 +200,7 @@
     "nome": "SACOLA KRAFT G 1UN 24X16CM",
     "categoria": "Embalagem",
     "preco": 1.99,
-    "estoque": 125.0
+    "estoque": 117.0
   },
   {
     "codigo": "106",
@@ -221,7 +221,7 @@
     "nome": "SAL EM SACHE C/200G BELLA",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": -7.0
+    "estoque": -8.0
   },
   {
     "codigo": "115",
@@ -236,6 +236,13 @@
     "categoria": "DESCARTAVEIS",
     "preco": 2.25,
     "estoque": -144.0
+  },
+  {
+    "codigo": "122",
+    "nome": "GUARDA CHUVA MANUAL 130CM 10V RETO COM CAPA COLOR",
+    "categoria": "-",
+    "preco": 35.0,
+    "estoque": 1.0
   },
   {
     "codigo": "123",
@@ -259,11 +266,25 @@
     "estoque": 13.0
   },
   {
+    "codigo": "126",
+    "nome": "PROTETOR DE FELTRO C/2UN 8,5CM QUADRADO CLINK",
+    "categoria": "UTENSILIOS",
+    "preco": 6.99,
+    "estoque": 0.0
+  },
+  {
     "codigo": "127",
     "nome": "GANCHO 4KG C/1UN",
     "categoria": "UTENSILIOS",
     "preco": 6.5,
     "estoque": 2.0
+  },
+  {
+    "codigo": "128",
+    "nome": "PROTETOR DE FELTRO C/2UN 8,5CM REDONDO CLINK",
+    "categoria": "UTENSILIOS",
+    "preco": 6.99,
+    "estoque": 0.0
   },
   {
     "codigo": "129",
@@ -347,7 +368,7 @@
     "nome": "SACOLA KRAFT P 1UN 17X10CM PLUMA",
     "categoria": "Embalagem",
     "preco": 1.4,
-    "estoque": 54.0
+    "estoque": 47.0
   },
   {
     "codigo": "163",
@@ -424,7 +445,7 @@
     "nome": "COPO TERMICO 120ML C/20UN BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 120.0
+    "estoque": 118.0
   },
   {
     "codigo": "212",
@@ -585,7 +606,7 @@
     "nome": "ESPONJA MULTIUSO C/4UN ALKLIN",
     "categoria": "UTENSILIOS",
     "preco": 3.99,
-    "estoque": 299.0
+    "estoque": 298.0
   },
   {
     "codigo": "292",
@@ -704,7 +725,7 @@
     "nome": "FACA REFEICAO PREMIUM BRANCA C/50UN",
     "categoria": "-",
     "preco": 2.99,
-    "estoque": 29.0
+    "estoque": 28.0
   },
   {
     "codigo": "320",
@@ -956,7 +977,7 @@
     "nome": "PANO DE CHAO ALVEJADO CAIPIRA 45CMX68CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 197.0
+    "estoque": 188.0
   },
   {
     "codigo": "398",
@@ -1530,14 +1551,14 @@
     "nome": "DETERGENTE SUPREMA NATURAL CLEAR 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 26.0
+    "estoque": 25.0
   },
   {
     "codigo": "559",
     "nome": "DETERGENTE SUPREMA  NEUTRO 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 36.0
+    "estoque": 35.0
   },
   {
     "codigo": "562",
@@ -1634,7 +1655,7 @@
     "codigo": "578",
     "nome": "CORTADOR DE UNHAS  MONALIZA",
     "categoria": "Outras",
-    "preco": 13.99,
+    "preco": 6.99,
     "estoque": 1.0
   },
   {
@@ -1750,6 +1771,13 @@
     "estoque": 13.0
   },
   {
+    "codigo": "623",
+    "nome": "GANCHO DE PLASTICO 2 PEÇAS 8CM ADESIVO PANDA",
+    "categoria": "-",
+    "preco": 7.99,
+    "estoque": 3.0
+  },
+  {
     "codigo": "624",
     "nome": "KIT LIXEIRA/RODO/PORTA KEITA",
     "categoria": "PRODUTO DE LIMPEZA",
@@ -1859,7 +1887,7 @@
     "nome": "D5 1,15L FOLHA DE ALUMINIO C/10UN  WYDA",
     "categoria": "Embalagem",
     "preco": 17.5,
-    "estoque": 9.0
+    "estoque": 4.0
   },
   {
     "codigo": "659",
@@ -2359,6 +2387,13 @@
     "estoque": 8.0
   },
   {
+    "codigo": "826",
+    "nome": "GANCHOS PORTA CHAVES C/3UN",
+    "categoria": "UTENSILIOS",
+    "preco": 8.0,
+    "estoque": 2.0
+  },
+  {
     "codigo": "827",
     "nome": "GA20 ROCAMBOLE C /10UN ALTO CRISTAL",
     "categoria": "DESCARTAVEIS",
@@ -2404,7 +2439,7 @@
     "codigo": "838",
     "nome": "CALÇA P/PORTA C/2UN  MAXXIMO",
     "categoria": "Outras",
-    "preco": 5.99,
+    "preco": 6.99,
     "estoque": 5.0
   },
   {
@@ -2440,7 +2475,7 @@
     "nome": "RODO PIA IDEAL SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.99,
-    "estoque": 26.0
+    "estoque": 25.0
   },
   {
     "codigo": "852",
@@ -2552,7 +2587,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 180ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 288.0
+    "estoque": 286.0
   },
   {
     "codigo": "897",
@@ -2636,7 +2671,7 @@
     "nome": "SACOLA  SOS LISA GG C/ALÇA C/20UN 30X20X36 PLUMA (PA00735)",
     "categoria": "Embalagem",
     "preco": 39.99,
-    "estoque": 23.0
+    "estoque": 22.0
   },
   {
     "codigo": "910",
@@ -3014,7 +3049,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/50UN",
     "categoria": "SACO LIXO",
     "preco": 38.5,
-    "estoque": 110.0
+    "estoque": 109.0
   },
   {
     "codigo": "1042",
@@ -3259,7 +3294,7 @@
     "nome": "MARMITEX DE ISOPOR 500ML C/10UN TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 5.99,
-    "estoque": 87.0
+    "estoque": 85.0
   },
   {
     "codigo": "1145",
@@ -3567,7 +3602,7 @@
     "nome": "POTE REDONDO 500ML C/TAMPA C/24UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 27.99,
-    "estoque": 22.0
+    "estoque": 21.0
   },
   {
     "codigo": "1299",
@@ -3602,7 +3637,7 @@
     "nome": "TOP LIXO PIA E BANHEIRO BRANCO C/40UN PACK LIXO",
     "categoria": "SACO LIXO",
     "preco": 7.99,
-    "estoque": 134.0
+    "estoque": 132.0
   },
   {
     "codigo": "1315",
@@ -3672,7 +3707,7 @@
     "nome": "TOALHA INTERFOLHA BRANCA (VERDE) C/1000UN ISAPEL",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 16.0,
-    "estoque": 135.0
+    "estoque": 130.0
   },
   {
     "codigo": "1331",
@@ -3889,7 +3924,7 @@
     "nome": "BORRIFADOR UNILUK 500ML C/ BICO ABRE-FECH",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.99,
-    "estoque": -20.0
+    "estoque": -21.0
   },
   {
     "codigo": "1463",
@@ -3931,7 +3966,7 @@
     "nome": "G56MA BOLO ALTA  MILLENIUM GALVONOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 7.0,
-    "estoque": 145.0
+    "estoque": 144.0
   },
   {
     "codigo": "1476",
@@ -4029,14 +4064,14 @@
     "nome": "TOALHA INTERFOLHA CELULOSE PREMIUM WHITE PAPER C/1000UN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 23.99,
-    "estoque": 127.0
+    "estoque": 125.0
   },
   {
     "codigo": "1526",
     "nome": "PANO DE PRATO BRANCO/ESTAMPADO TATI/NACIONAL 66X38CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.99,
-    "estoque": 204.0
+    "estoque": 201.0
   },
   {
     "codigo": "1530",
@@ -4246,7 +4281,7 @@
     "nome": "SACOLA VERDE REFORÇADA 1KG 50X70",
     "categoria": "Embalagem",
     "preco": 16.99,
-    "estoque": -10.0
+    "estoque": -11.0
   },
   {
     "codigo": "1714",
@@ -5079,7 +5114,7 @@
     "nome": "GARFO SOFT BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 5.5,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "2298",
@@ -6234,7 +6269,7 @@
     "nome": "SACO PLASTICO PE C/100UN P/GELAO 05X24X02",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": 204.0
+    "estoque": 203.0
   },
   {
     "codigo": "3072",
@@ -6682,7 +6717,7 @@
     "nome": "TAMPA P/ COPO TERMICO 120ML C/100UN",
     "categoria": "DESCARTAVEIS",
     "preco": 12.2,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "3345",
@@ -6690,6 +6725,13 @@
     "categoria": "UTENSILIOS",
     "preco": 4.99,
     "estoque": 13.0
+  },
+  {
+    "codigo": "3347",
+    "nome": "CORTADOR DE UNHAS  MONALIZA",
+    "categoria": "Outras",
+    "preco": 6.99,
+    "estoque": -1.0
   },
   {
     "codigo": "3401",
@@ -7347,7 +7389,7 @@
     "nome": "B120 FOLHA D ALUMINIO 500ML C/10UN PRAV.",
     "categoria": "Embalagem",
     "preco": 9.5,
-    "estoque": 95.0
+    "estoque": 94.0
   },
   {
     "codigo": "6009",
@@ -7390,6 +7432,13 @@
     "categoria": "-",
     "preco": 4.99,
     "estoque": 1.0
+  },
+  {
+    "codigo": "6112",
+    "nome": "KIT GANCHOS C/2UN INOX",
+    "categoria": "UTENSILIOS",
+    "preco": 10.99,
+    "estoque": -1.0
   },
   {
     "codigo": "6141",
@@ -7963,7 +8012,7 @@
     "nome": "BH-200 3 DIVISORIAS - C/10UN B APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 9.99,
-    "estoque": 0.0
+    "estoque": -2.0
   },
   {
     "codigo": "7934",
@@ -8118,6 +8167,13 @@
     "categoria": "UTENSILIOS",
     "preco": 24.99,
     "estoque": 1.0
+  },
+  {
+    "codigo": "8256",
+    "nome": "CALÇA P/PORTA C/2UN  JX",
+    "categoria": "Outras",
+    "preco": 5.99,
+    "estoque": 0.0
   },
   {
     "codigo": "8276",
@@ -8530,7 +8586,7 @@
     "nome": "SACOS PLASTICO PEBD 25X35X0,06 200G HELVIPACK",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": -25.0
+    "estoque": -26.0
   },
   {
     "codigo": "10887",
@@ -8544,7 +8600,7 @@
     "nome": "PANO MULTIUSO AZUL C/50 PANOS 30CMX25CM MR. PLUS TALGE",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 17.0,
-    "estoque": 62.0
+    "estoque": 61.0
   },
   {
     "codigo": "11177",
@@ -8621,7 +8677,7 @@
     "nome": "BALANÇA DIGITAL 10KG FRATELLI",
     "categoria": "Outras",
     "preco": 32.5,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "12906",
@@ -8803,7 +8859,7 @@
     "nome": "D695 KIT POTE TRANSPARENTE  P/ MOLHO CAIXA FECHADA",
     "categoria": "DESCARTAVEIS",
     "preco": 168.0,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "24722",
@@ -9297,7 +9353,7 @@
   },
   {
     "codigo": "67996",
-    "nome": "GANCHO DE PLASTICO ADESIVO 4 PEÇAS 5CM BRANCO",
+    "nome": "GANCHO DE PLASTICO ADESIVO C/4UN 5CM STICKHOOK",
     "categoria": "-",
     "preco": 4.99,
     "estoque": 3.0
@@ -9306,7 +9362,7 @@
     "codigo": "69777",
     "nome": "GANCHO DE PLASTICO 3 PEÇAS COM VENTOSA BRANCO",
     "categoria": "-",
-    "preco": 6.99,
+    "preco": 7.99,
     "estoque": 3.0
   },
   {
@@ -9716,25 +9772,11 @@
     "estoque": -2.0
   },
   {
-    "codigo": "129010",
-    "nome": "KIT GANCHOS C/2UN INOX",
-    "categoria": "UTENSILIOS",
-    "preco": 11.0,
-    "estoque": -1.0
-  },
-  {
     "codigo": "129011",
     "nome": "GANCHOS VENTOSA C/2UN",
     "categoria": "UTENSILIOS",
     "preco": 7.9,
     "estoque": -11.0
-  },
-  {
-    "codigo": "129012",
-    "nome": "GANCHOS PORTA CHAVES C/3UN",
-    "categoria": "UTENSILIOS",
-    "preco": 8.0,
-    "estoque": 2.0
   },
   {
     "codigo": "129013",
@@ -10449,20 +10491,6 @@
     "categoria": "-",
     "preco": 7000.0,
     "estoque": 0.0
-  },
-  {
-    "codigo": "897517",
-    "nome": "GUARDA CHUVA MANUAL 130CM 10V RETO COM CAPA COLOR",
-    "categoria": "-",
-    "preco": 35.0,
-    "estoque": 1.0
-  },
-  {
-    "codigo": "976423",
-    "nome": "GANCHO DE PLASTICO 2 PEÇAS 8CM ADESIVO PANDA",
-    "categoria": "-",
-    "preco": 7.99,
-    "estoque": 3.0
   },
   {
     "codigo": "1211375",
