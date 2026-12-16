@@ -802,14 +802,14 @@
     "nome": "PERCABONATO  DE SODIO 1KG TUFF AZULIM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 39.99,
-    "estoque": 23.0
+    "estoque": 22.0
   },
   {
     "codigo": "342",
     "nome": "PLASTICO BOLHA 43X10M MICRA 20 MN. PLAST",
     "categoria": "Embalagem",
     "preco": 16.99,
-    "estoque": 4.0
+    "estoque": 3.0
   },
   {
     "codigo": "343",
@@ -823,7 +823,7 @@
     "nome": "ESPONJA LIMPEZA PESADA FLASHLIMP",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.99,
-    "estoque": 29.0
+    "estoque": 27.0
   },
   {
     "codigo": "346",
@@ -963,7 +963,7 @@
     "nome": "PANO DE CHAO XADREZ 45CMX68CM SOUZA BR2",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 116.0
+    "estoque": 114.0
   },
   {
     "codigo": "390",
@@ -1040,7 +1040,7 @@
     "nome": "CORDA PARA VARAL 30M JS",
     "categoria": "UTENSILIOS",
     "preco": 14.99,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "412",
@@ -1551,7 +1551,7 @@
     "nome": "DETERGENTE SUPREMA NATURAL CLEAR 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 25.0
+    "estoque": 23.0
   },
   {
     "codigo": "559",
@@ -1705,7 +1705,7 @@
     "nome": "GARRAFA PLASTICO 600ML PRETO NEON",
     "categoria": "UTENSILIOS",
     "preco": 11.5,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "607",
@@ -1733,7 +1733,7 @@
     "nome": "PROTETOR DE FOGAO C/12UN FOLHA DE ALUMINIO MOLDADA WYDA",
     "categoria": "Embalagem",
     "preco": 10.5,
-    "estoque": -6.0
+    "estoque": -7.0
   },
   {
     "codigo": "613",
@@ -1817,7 +1817,7 @@
     "nome": "TOP LIXO PRETO 15L C/60UN PACK LIXO",
     "categoria": "SACO LIXO",
     "preco": 15.99,
-    "estoque": 122.0
+    "estoque": 121.0
   },
   {
     "codigo": "637",
@@ -2265,7 +2265,7 @@
     "nome": "LIMPA CERAMICAS E AZULEJOS AZULIM LAVANDA 1L START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.5,
-    "estoque": 60.0
+    "estoque": 59.0
   },
   {
     "codigo": "789",
@@ -3049,7 +3049,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/50UN",
     "categoria": "SACO LIXO",
     "preco": 38.5,
-    "estoque": 104.0
+    "estoque": 103.0
   },
   {
     "codigo": "1042",
@@ -3063,7 +3063,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/100UN",
     "categoria": "SACO LIXO",
     "preco": 59.99,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "1044",
@@ -3119,7 +3119,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 266.0
+    "estoque": 264.0
   },
   {
     "codigo": "1053",
@@ -3252,7 +3252,7 @@
     "nome": "RODO ALUMINIO 50CM C/CABO 1,50 MT C/ROSCA SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 45.0,
-    "estoque": 2.0
+    "estoque": 0.0
   },
   {
     "codigo": "1135",
@@ -3315,7 +3315,7 @@
     "nome": "FIBRA LIMP. PESADA 1UN 260X102MM BETTANIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.99,
-    "estoque": 22.0
+    "estoque": 21.0
   },
   {
     "codigo": "1149",
@@ -3707,7 +3707,7 @@
     "nome": "TOALHA INTERFOLHA BRANCA (VERDE) C/1000UN ISAPEL",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 16.0,
-    "estoque": 128.0
+    "estoque": 122.0
   },
   {
     "codigo": "1331",
@@ -3875,7 +3875,7 @@
     "nome": "LIXEIRINHA DE MESA . 2L ARQPLAST",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.99,
-    "estoque": 5.1
+    "estoque": 4.1
   },
   {
     "codigo": "1430",
@@ -4379,7 +4379,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 250ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 11.99,
-    "estoque": 166.0
+    "estoque": 165.0
   },
   {
     "codigo": "1777",
@@ -4638,7 +4638,7 @@
     "nome": "BANDEJA BF03 FUNDA C/100UN 235X180X33MM BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 35.99,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "1937",
@@ -5310,7 +5310,7 @@
     "nome": "G78M BOLO MEDIA MILL. GALVANOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 24.5,
-    "estoque": 30.0
+    "estoque": 29.0
   },
   {
     "codigo": "2411",
@@ -5478,7 +5478,7 @@
     "nome": "ESPONJA  ANTIRISCO C/4UN ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.0,
-    "estoque": 57.0
+    "estoque": 56.0
   },
   {
     "codigo": "2599",
@@ -5604,7 +5604,7 @@
     "nome": "POTE REDONDO 250ML C/TAMPA C/24UN DANUBIO",
     "categoria": "DESCARTAVEIS",
     "preco": 15.99,
-    "estoque": 6.0
+    "estoque": 5.0
   },
   {
     "codigo": "2717",
@@ -6318,7 +6318,7 @@
     "nome": "POTE E TAMPA RET.500ML C/24UN GOUR MAX",
     "categoria": "DESCARTAVEIS",
     "preco": 29.99,
-    "estoque": 128.0
+    "estoque": 127.0
   },
   {
     "codigo": "3106",
@@ -6507,7 +6507,7 @@
     "nome": "CAIXA TERMICA ISOPOR ISOTERM 250G",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 491.0
+    "estoque": 456.0
   },
   {
     "codigo": "3150",
@@ -6983,7 +6983,7 @@
     "nome": "PANOS DE MICROFIBRAS C/3UN ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.99,
-    "estoque": 43.0
+    "estoque": 42.0
   },
   {
     "codigo": "3989",
@@ -7333,7 +7333,7 @@
     "nome": "PAPEL HIGIENICO SIMPLE  64X30 30M X10CM  FOFINHO FECHADO",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 89.0,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "5579",
@@ -7592,7 +7592,7 @@
     "nome": "VARAL DE AÇO REVESTIDO FORT 20METROS",
     "categoria": "-",
     "preco": 4.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "7003",
@@ -8775,14 +8775,14 @@
     "nome": "SACO ZIP 20X30 C/20UN ARMAZEM",
     "categoria": "DESCARTAVEIS",
     "preco": 13.5,
-    "estoque": 61.0
+    "estoque": 60.0
   },
   {
     "codigo": "20021",
     "nome": "SACOLA PLASTICA MILHEIRO BRANCA 25X35 200G",
     "categoria": "Embalagem",
     "preco": 7.99,
-    "estoque": 20.0
+    "estoque": 17.0
   },
   {
     "codigo": "20032",
@@ -9265,7 +9265,7 @@
     "nome": "PANO PARA PIA ESTAMPADO 25X25 1 UN",
     "categoria": "-",
     "preco": 2.5,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "32323",
