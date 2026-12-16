@@ -963,7 +963,7 @@
     "nome": "PANO DE CHAO XADREZ 45CMX68CM SOUZA BR2",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 114.0
+    "estoque": 107.0
   },
   {
     "codigo": "390",
@@ -977,7 +977,7 @@
     "nome": "PANO DE CHAO ALVEJADO CAIPIRA 45CMX68CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 181.0
+    "estoque": 180.0
   },
   {
     "codigo": "398",
@@ -1523,7 +1523,7 @@
     "nome": "GARRAFA PE QUADRADA 500ML C/10UN DECOPLAST",
     "categoria": "Embalagem",
     "preco": 9.99,
-    "estoque": 85.0
+    "estoque": 84.0
   },
   {
     "codigo": "554",
@@ -1572,7 +1572,7 @@
     "nome": "AGUA SANITARIA SUPREMA 2L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.0,
-    "estoque": 8.0
+    "estoque": 7.0
   },
   {
     "codigo": "564",
@@ -2202,7 +2202,7 @@
     "nome": "NAFTALINA AZULIM 30G START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 136.0
+    "estoque": 135.0
   },
   {
     "codigo": "766",
@@ -2748,7 +2748,7 @@
     "nome": "CAIXA P/BOLO N06 26X26X10 NIAGRA",
     "categoria": "Embalagem",
     "preco": 5.7,
-    "estoque": 3.0
+    "estoque": 0.0
   },
   {
     "codigo": "931",
@@ -3049,7 +3049,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/50UN",
     "categoria": "SACO LIXO",
     "preco": 38.5,
-    "estoque": 103.0
+    "estoque": 102.0
   },
   {
     "codigo": "1042",
@@ -3441,7 +3441,7 @@
     "nome": "MARMITEX DE ISOPOR 1100ML C/10UN  TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 99.0
+    "estoque": 98.0
   },
   {
     "codigo": "1187",
@@ -3553,7 +3553,7 @@
     "nome": "PAPEL HIGIENICO BRANCO  EUROPEL 08 ROLOS - 150m",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 35.5,
-    "estoque": 110.0
+    "estoque": 109.0
   },
   {
     "codigo": "1290",
@@ -3735,7 +3735,7 @@
     "nome": "MARMITEX DE ISOPOR 750ML C100/UN COPOBRAS",
     "categoria": "DESCARTAVEIS",
     "preco": 61.5,
-    "estoque": 53.0
+    "estoque": 52.0
   },
   {
     "codigo": "1343",
@@ -4302,7 +4302,7 @@
     "nome": "SACOLA PRETA 1KG 30X40",
     "categoria": "Embalagem",
     "preco": 19.99,
-    "estoque": -21.0
+    "estoque": -22.0
   },
   {
     "codigo": "1719",
@@ -4974,7 +4974,7 @@
     "nome": "LUVA NITRILICA PRETA G  S/PO C/100UN TALGE",
     "categoria": "DESCARTAVEIS",
     "preco": 31.99,
-    "estoque": 50.0
+    "estoque": 49.0
   },
   {
     "codigo": "2140",
@@ -5072,7 +5072,7 @@
     "nome": "D405-4 POTE QUADRADO C/4 DIVISOES C/10UN",
     "categoria": "DESCARTAVEIS",
     "preco": 8.5,
-    "estoque": -18.0
+    "estoque": -19.0
   },
   {
     "codigo": "2241",
@@ -5310,7 +5310,7 @@
     "nome": "G78M BOLO MEDIA MILL. GALVANOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 24.5,
-    "estoque": 29.0
+    "estoque": 28.0
   },
   {
     "codigo": "2411",
@@ -5912,7 +5912,7 @@
     "nome": "BACIA PLASTICA 18L ARQPLAST",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 19.0,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "2913",
@@ -5940,7 +5940,7 @@
     "nome": "TAMPA P/COPO 770ML C/50UN ULTRA",
     "categoria": "DESCARTAVEIS",
     "preco": 13.99,
-    "estoque": 52.0
+    "estoque": 50.0
   },
   {
     "codigo": "2925",
@@ -6290,7 +6290,7 @@
     "nome": "KIT POTE E TAMPA RET. 750ML C/12UN GOUR MAX",
     "categoria": "DESCARTAVEIS",
     "preco": 21.5,
-    "estoque": 13.0
+    "estoque": 12.0
   },
   {
     "codigo": "3078",
@@ -6374,7 +6374,7 @@
     "nome": "POTE E TAMPA REDONDO 500ML C/TAMPA C/24UN DANUBIO",
     "categoria": "DESCARTAVEIS",
     "preco": 23.99,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "3119",
@@ -6493,7 +6493,7 @@
     "nome": "PACK LIXO PIA E BANHEIRO BIO CHA BRANCO C/80UN",
     "categoria": "SACO LIXO",
     "preco": 13.99,
-    "estoque": 61.0
+    "estoque": 60.0
   },
   {
     "codigo": "3148",
@@ -6507,7 +6507,7 @@
     "nome": "CAIXA TERMICA ISOPOR ISOTERM 250G",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 456.0
+    "estoque": 454.0
   },
   {
     "codigo": "3150",
@@ -7095,7 +7095,7 @@
     "nome": "LIMPADOR DE SUPERFICIE SANOL SANDALO E GENGIBRE 120ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "4041",
@@ -7319,14 +7319,14 @@
     "nome": "PANO MULTIUSO AZUL 28CMx50CM INOVEN",
     "categoria": "-",
     "preco": 17.0,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "5574",
     "nome": "PAPEL HIGIENICO SIMPLES 4X30M X10CM FOFINHO",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 5.99,
-    "estoque": 38.0
+    "estoque": 37.0
   },
   {
     "codigo": "5575",
@@ -7798,6 +7798,13 @@
     "estoque": 0.0
   },
   {
+    "codigo": "7618",
+    "nome": "PREGO DE AÇO 3,3X50 40 GRAMAS",
+    "categoria": "-",
+    "preco": 3.99,
+    "estoque": 10.0
+  },
+  {
     "codigo": "7623",
     "nome": "PENDENTE GUIRLANDA 22 CM PINHA E AZEVINHOS BONECO",
     "categoria": "Embalagem",
@@ -8090,6 +8097,13 @@
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 12.5,
     "estoque": 2.0
+  },
+  {
+    "codigo": "7976",
+    "nome": "KIT LEGAL 5 BUCHAS C/ 5 PARAFUSOS",
+    "categoria": "-",
+    "preco": 3.99,
+    "estoque": 3.0
   },
   {
     "codigo": "7978",
@@ -8607,7 +8621,7 @@
     "nome": "PANO MULTIUSO AZUL C/50 PANOS 30CMX25CM MR. PLUS TALGE",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 17.0,
-    "estoque": 61.0
+    "estoque": 59.0
   },
   {
     "codigo": "11177",
@@ -8649,7 +8663,7 @@
     "nome": "LIMPA AZULEJO  SEM CABO SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.5,
-    "estoque": -37.0
+    "estoque": -38.0
   },
   {
     "codigo": "11682",
@@ -8908,7 +8922,7 @@
     "nome": "PAPEL ACOPLADO C/PELICULA 30X38 C/400UN CAIXA FECHADA",
     "categoria": "DESCARTAVEIS",
     "preco": 61.99,
-    "estoque": -1.0
+    "estoque": -2.0
   },
   {
     "codigo": "28645",
@@ -9237,7 +9251,7 @@
     "nome": "SODA CAUSTICA VOREL 500G AZULIM START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 21.99,
-    "estoque": 119.0
+    "estoque": 117.0
   },
   {
     "codigo": "31686",
@@ -9391,7 +9405,7 @@
     "nome": "SACO PRA LIXO REFORÇADO  200L  C/10 PRETO",
     "categoria": "SACO LIXO",
     "preco": 21.0,
-    "estoque": 157.0
+    "estoque": 156.0
   },
   {
     "codigo": "72716",
@@ -9441,6 +9455,13 @@
     "categoria": "-",
     "preco": 6.99,
     "estoque": 1.0
+  },
+  {
+    "codigo": "76518",
+    "nome": "PLACA DE SINALIZAÇÃO",
+    "categoria": "-",
+    "preco": 43.99,
+    "estoque": 0.0
   },
   {
     "codigo": "78787",
@@ -9762,7 +9783,7 @@
     "nome": "AMACIANTE DE ROUPAS SUPREMA TOQUE DE AMOR 2L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 9.5,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "129006",
@@ -10714,7 +10735,7 @@
     "nome": "GATILHO PARA BORRIFADOR",
     "categoria": "Outras",
     "preco": 3.99,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "7909875076510",
