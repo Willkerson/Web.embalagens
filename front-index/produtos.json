@@ -32,7 +32,7 @@
     "nome": "SACOLA DE PAPEL 32X26CM CORAÇÃO",
     "categoria": "-",
     "preco": 6.99,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "16",
@@ -382,7 +382,7 @@
     "nome": "COLHER SOFT BRANCA C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 20.0
+    "estoque": 19.0
   },
   {
     "codigo": "168",
@@ -893,7 +893,7 @@
     "nome": "ESPONJA SALVA UNHA ALCKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 1.99,
-    "estoque": 4.0
+    "estoque": 3.0
   },
   {
     "codigo": "361",
@@ -1187,7 +1187,7 @@
     "nome": "CUMBUCA QUALITY LINE 12 C/10UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 2.99,
-    "estoque": 158.0
+    "estoque": 153.0
   },
   {
     "codigo": "441",
@@ -1824,7 +1824,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 7L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 72.0
+    "estoque": 71.0
   },
   {
     "codigo": "638",
@@ -2937,7 +2937,7 @@
     "nome": "SACOLA P/PRESENTE 21CMX10M",
     "categoria": "-",
     "preco": 6.99,
-    "estoque": 2.0
+    "estoque": -1.0
   },
   {
     "codigo": "0514",
@@ -3553,7 +3553,7 @@
     "nome": "PAPEL HIGIENICO BRANCO  EUROPEL 08 ROLOS - 150m",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 35.5,
-    "estoque": 109.0
+    "estoque": 108.0
   },
   {
     "codigo": "1290",
@@ -5338,7 +5338,7 @@
     "nome": "GUARDANAPO DE PAPEL WHITEPAPER C/50UN 20X22CM",
     "categoria": "DESCARTAVEIS",
     "preco": 1.99,
-    "estoque": 195.0
+    "estoque": 193.0
   },
   {
     "codigo": "2445",
@@ -6101,7 +6101,7 @@
     "nome": "COPO DESCARTAVEL 180ML PS C/100UN FASTCUP",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 344.0
+    "estoque": 342.0
   },
   {
     "codigo": "2995",
@@ -9657,7 +9657,7 @@
     "nome": "PALITO ESPETO TALGE 25CM BAMBU C/50",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 4.0,
-    "estoque": 5.0
+    "estoque": 4.0
   },
   {
     "codigo": "79322",
