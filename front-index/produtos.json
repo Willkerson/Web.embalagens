@@ -816,7 +816,7 @@
     "nome": "PLASTICO BOLHA 43X10M MICRA 20 MN. PLAST",
     "categoria": "Embalagem",
     "preco": 16.99,
-    "estoque": -2.0
+    "estoque": -3.0
   },
   {
     "codigo": "343",
@@ -1026,7 +1026,7 @@
     "nome": "GARFO SOBREMESA BRANCO C/50UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 4.99,
-    "estoque": 36.0
+    "estoque": 35.0
   },
   {
     "codigo": "407",
@@ -1831,7 +1831,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 7L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 56.0
+    "estoque": 54.0
   },
   {
     "codigo": "638",
@@ -1880,7 +1880,7 @@
     "nome": "ASSADEIRA DE ALUMINIO RETANGULAR PRA VIAGEM 4L",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 53.0
+    "estoque": 51.0
   },
   {
     "codigo": "656",
@@ -3126,7 +3126,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 258.0
+    "estoque": 256.0
   },
   {
     "codigo": "1053",
@@ -3385,7 +3385,7 @@
     "nome": "FITA ADESIVA POLIPROPILENO TRANSPARENTE 48MMX40M TECTAPE",
     "categoria": "PAPELARIA",
     "preco": 4.99,
-    "estoque": 55.0
+    "estoque": 54.0
   },
   {
     "codigo": "1168",
@@ -3553,7 +3553,7 @@
     "nome": "BOBINA PICOTADA 2,5KG C/500UN P/ ALIMENTOS 25X33 EXTRUSA",
     "categoria": "Embalagem",
     "preco": 25.0,
-    "estoque": 39.0
+    "estoque": 38.0
   },
   {
     "codigo": "1281",
@@ -3651,7 +3651,7 @@
     "nome": "TOP LIXO PIA E BANHEIRO TUTTI-FRUITI C/80UN DIVA",
     "categoria": "SACO LIXO",
     "preco": 13.99,
-    "estoque": 13.0
+    "estoque": 12.0
   },
   {
     "codigo": "1316",
@@ -4315,7 +4315,7 @@
     "codigo": "1715",
     "nome": "SACOLA VERDE REFORÇADA 1KG 90X100",
     "categoria": "Embalagem",
-    "preco": 16.99,
+    "preco": 17.99,
     "estoque": 5.0
   },
   {
@@ -4351,7 +4351,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 4L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 37.0
+    "estoque": 36.0
   },
   {
     "codigo": "1755",
@@ -4400,7 +4400,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 250ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 11.99,
-    "estoque": 161.0
+    "estoque": 160.0
   },
   {
     "codigo": "1777",
@@ -4470,7 +4470,7 @@
     "nome": "LUVA NITRILICA PRETA P S/PO C/100UN TALGE",
     "categoria": "DESCARTAVEIS",
     "preco": 31.99,
-    "estoque": 37.0
+    "estoque": 36.0
   },
   {
     "codigo": "1818",
@@ -4568,7 +4568,7 @@
     "nome": "VASSOURA PIAÇAVA SINTETICA ALKLIN C/CABO",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 16.25,
-    "estoque": 61.0
+    "estoque": 60.0
   },
   {
     "codigo": "1902",
@@ -4631,7 +4631,7 @@
     "nome": "PAPEL MANTEIGA 29X4 PRAVIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 3.5,
-    "estoque": 21.0
+    "estoque": 20.0
   },
   {
     "codigo": "1931",
@@ -4834,7 +4834,7 @@
     "nome": "TAMPA PARA ASSADEIRA OVAL  4L PRA VIAGENS",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 27.0
+    "estoque": 26.0
   },
   {
     "codigo": "2065",
@@ -4911,7 +4911,7 @@
     "nome": "FOLHA DE ALUMINIO 30X4M PRAVIAGEM",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 77.0
+    "estoque": 76.0
   },
   {
     "codigo": "2094",
@@ -5058,7 +5058,7 @@
     "nome": "VASSOURA VARRE KANTO C/CABO ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 15.5,
-    "estoque": 87.0
+    "estoque": 86.0
   },
   {
     "codigo": "2193",
@@ -5457,7 +5457,7 @@
     "nome": "EXTENSAO BIPOLAR 3M FC",
     "categoria": "UTENSILIOS",
     "preco": 10.0,
-    "estoque": -1.0
+    "estoque": -2.0
   },
   {
     "codigo": "2555",
@@ -5674,7 +5674,7 @@
     "nome": "GARFO REFEICAO BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 10.0
+    "estoque": 9.0
   },
   {
     "codigo": "2789",
@@ -5996,7 +5996,7 @@
     "nome": "PRATO RASO PR26 BRC/10UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 8.5,
-    "estoque": 19.0
+    "estoque": 16.0
   },
   {
     "codigo": "2938",
@@ -6122,7 +6122,7 @@
     "nome": "COPO DESCARTAVEL 180ML PS C/100UN FASTCUP",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 333.0
+    "estoque": 332.0
   },
   {
     "codigo": "2995",
@@ -6339,7 +6339,7 @@
     "nome": "POTE E TAMPA RET.500ML C/24UN GOUR MAX",
     "categoria": "DESCARTAVEIS",
     "preco": 29.99,
-    "estoque": 124.0
+    "estoque": 123.0
   },
   {
     "codigo": "3106",
@@ -7256,7 +7256,7 @@
     "nome": "PRATO RASO 15CM GPACK",
     "categoria": "DESCARTAVEIS",
     "preco": 1.99,
-    "estoque": 55.0
+    "estoque": 51.0
   },
   {
     "codigo": "5012",
@@ -8089,7 +8089,7 @@
     "nome": "MULTI SEPT HC-60 ALCOOL GEL 70% FRASCO 60ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": -2.0
+    "estoque": -3.0
   },
   {
     "codigo": "7954",
@@ -8663,7 +8663,7 @@
     "nome": "POTE QUADRADO 250ML C/20UN PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 21.0,
-    "estoque": 8.0
+    "estoque": 6.0
   },
   {
     "codigo": "11180",
@@ -10567,7 +10567,7 @@
     "nome": "TAMPA PARA ASSADEIRA OVAL 7L PRAVIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 4.99,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "5076514",
