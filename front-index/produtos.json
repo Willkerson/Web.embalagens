@@ -207,7 +207,7 @@
     "nome": "SACOLA KRAFT GG 1UN  30X20X36CM",
     "categoria": "Embalagem",
     "preco": 2.5,
-    "estoque": -14.0
+    "estoque": -22.0
   },
   {
     "codigo": "109",
@@ -235,7 +235,7 @@
     "nome": "G34P MINI COLOMBA 500ML GALVONOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 2.25,
-    "estoque": -172.0
+    "estoque": -174.0
   },
   {
     "codigo": "122",
@@ -1299,7 +1299,7 @@
     "nome": "D56 B0LO E TORTA ROMA MEDIA B BRANCA",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": 101.0
+    "estoque": 100.0
   },
   {
     "codigo": "464",
@@ -1600,7 +1600,7 @@
     "nome": "REMOVEDOR SUPREMA FLORATA 1L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 13.99,
-    "estoque": 8.0
+    "estoque": 7.0
   },
   {
     "codigo": "570",
@@ -1831,7 +1831,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 7L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 51.0
+    "estoque": 48.0
   },
   {
     "codigo": "638",
@@ -2209,7 +2209,7 @@
     "nome": "NAFTALINA AZULIM 30G START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 132.0
+    "estoque": 130.0
   },
   {
     "codigo": "766",
@@ -2272,7 +2272,7 @@
     "nome": "LIMPA CERAMICAS E AZULEJOS AZULIM LAVANDA 1L START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.5,
-    "estoque": 55.0
+    "estoque": 54.0
   },
   {
     "codigo": "789",
@@ -2419,7 +2419,7 @@
     "nome": "G32MB BAIXA TORTA MINI 750G GALV.",
     "categoria": "DESCARTAVEIS",
     "preco": 1.99,
-    "estoque": 92.0
+    "estoque": 91.0
   },
   {
     "codigo": "831",
@@ -2594,7 +2594,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 180ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 280.0
+    "estoque": 278.0
   },
   {
     "codigo": "897",
@@ -3126,7 +3126,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 254.0
+    "estoque": 253.0
   },
   {
     "codigo": "1053",
@@ -3287,7 +3287,7 @@
     "nome": "REFIL RODO ALUMINIO 30CM SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.0,
-    "estoque": 62.0
+    "estoque": 61.0
   },
   {
     "codigo": "1141",
@@ -3322,7 +3322,7 @@
     "nome": "FIBRA LIMP. PESADA 1UN 260X102MM BETTANIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.99,
-    "estoque": 262.0
+    "estoque": 261.0
   },
   {
     "codigo": "1149",
@@ -3602,7 +3602,7 @@
     "nome": "CAIXA P/BOLO N07 MEDIA 28X28X10 NIAGRA",
     "categoria": "Embalagem",
     "preco": 6.2,
-    "estoque": -1.0
+    "estoque": -5.0
   },
   {
     "codigo": "1298",
@@ -3987,7 +3987,7 @@
     "nome": "G80MA BOLO ALTA MILLENIUM GALVONOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 12.5,
-    "estoque": 18.0
+    "estoque": 16.0
   },
   {
     "codigo": "1479",
@@ -4211,7 +4211,7 @@
     "nome": "D50MM TORTA MDIA 1,5KG BR24CM DONA RITA",
     "categoria": "DESCARTAVEIS",
     "preco": 3.0,
-    "estoque": 35.0
+    "estoque": 32.0
   },
   {
     "codigo": "1649",
@@ -4421,7 +4421,7 @@
     "nome": "COPO 200ML CRISTAL C/10UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 6.25,
-    "estoque": 37.0
+    "estoque": 36.0
   },
   {
     "codigo": "1780",
@@ -4442,7 +4442,7 @@
     "nome": "TAÇA DE GIN CRISTAL 500ML 1PÇ ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 4.5,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "1785",
@@ -4582,7 +4582,7 @@
     "nome": "SACOS PLASTICO PEBD 200G  20X30",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": 14.0
+    "estoque": 13.0
   },
   {
     "codigo": "1908",
@@ -4911,7 +4911,7 @@
     "nome": "FOLHA DE ALUMINIO 30X4M PRAVIAGEM",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 75.0
+    "estoque": 74.0
   },
   {
     "codigo": "2094",
@@ -4946,7 +4946,7 @@
     "nome": "SACOLA BRANCA 1KG 30x40",
     "categoria": "SACO LIXO",
     "preco": 20.5,
-    "estoque": -4.0
+    "estoque": -5.0
   },
   {
     "codigo": "2102",
@@ -5289,7 +5289,7 @@
     "nome": "MAGICO REMOVEDOR DE SUJEIRA PESADA 2L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 38.0,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "2400",
@@ -5674,7 +5674,7 @@
     "nome": "GARFO REFEICAO BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 4.0
+    "estoque": 3.0
   },
   {
     "codigo": "2789",
@@ -5702,7 +5702,7 @@
     "nome": "G37MB TORTA PEQUENA BAIXA 1KG",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 17.0
+    "estoque": 12.0
   },
   {
     "codigo": "2815",
@@ -5996,7 +5996,7 @@
     "nome": "PRATO RASO PR26 BRC/10UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 8.5,
-    "estoque": 14.0
+    "estoque": 12.0
   },
   {
     "codigo": "2938",
@@ -6689,7 +6689,7 @@
     "nome": "PAPEL TOALHA SCALA PLUS C/120 TOALHAS C/2 ROLOS",
     "categoria": "PRODUTO DE HIGIENE",
     "preco": 8.5,
-    "estoque": 96.0
+    "estoque": 95.0
   },
   {
     "codigo": "3228",
@@ -7340,7 +7340,7 @@
     "nome": "PANO MULTIUSO AZUL 28CMx50CM INOVEN",
     "categoria": "-",
     "preco": 17.0,
-    "estoque": 7.0
+    "estoque": 6.0
   },
   {
     "codigo": "5574",
@@ -8397,7 +8397,7 @@
     "nome": "COPO DESCARTAVEL 500ML C/50UN ULTRA",
     "categoria": "DESCARTAVEIS",
     "preco": 12.99,
-    "estoque": 32.0
+    "estoque": 31.0
   },
   {
     "codigo": "9011",
@@ -8628,7 +8628,7 @@
     "nome": "SACOS PLASTICO PEBD 25X35X0,06 200G HELVIPACK",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": -30.0
+    "estoque": -31.0
   },
   {
     "codigo": "10887",
@@ -9804,7 +9804,7 @@
     "nome": "ESPONJA DE AÇO BOMBRIL 45G",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.75,
-    "estoque": 18.0
+    "estoque": 17.0
   },
   {
     "codigo": "129007",
@@ -10603,6 +10603,13 @@
     "categoria": "-",
     "preco": 8.0,
     "estoque": 2.0
+  },
+  {
+    "codigo": "151514343",
+    "nome": "TAMPA PARA MARMITEX SEPARADA (50 UNIDADES) TOTALPLAST",
+    "categoria": "DESCARTAVEIS",
+    "preco": 15.0,
+    "estoque": -1.0
   },
   {
     "codigo": "1715_1460",
