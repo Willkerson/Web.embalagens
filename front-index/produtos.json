@@ -382,7 +382,7 @@
     "nome": "COLHER SOFT BRANCA C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 114.0
+    "estoque": 113.0
   },
   {
     "codigo": "168",
@@ -627,7 +627,7 @@
     "nome": "VASSOURA PREMIUM COM CABO ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 18.0,
-    "estoque": 96.0
+    "estoque": 95.0
   },
   {
     "codigo": "296",
@@ -907,7 +907,7 @@
     "nome": "POTE REDONDO 145ML C/TAMPA C/24UN  PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 13.5,
-    "estoque": 15.0
+    "estoque": 13.0
   },
   {
     "codigo": "367",
@@ -970,7 +970,7 @@
     "nome": "PANO DE CHAO XADREZ 45CMX68CM SOUZA BR2",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.5,
-    "estoque": 75.0
+    "estoque": 74.0
   },
   {
     "codigo": "390",
@@ -1012,7 +1012,7 @@
     "nome": "FILM DE PVC 30MTS  28X15M TECKFIM",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 4.5,
-    "estoque": 69.0
+    "estoque": 68.0
   },
   {
     "codigo": "405",
@@ -1033,7 +1033,7 @@
     "nome": "G56MM TORTA MEDIA 1,7KG BR26CM GALVONOTEK",
     "categoria": "DESCARTAVEIS",
     "preco": 5.5,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "409",
@@ -1082,7 +1082,7 @@
     "nome": "FLANELA LARANJA 28X48CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 2.5,
-    "estoque": 51.0
+    "estoque": 49.0
   },
   {
     "codigo": "419",
@@ -1299,7 +1299,7 @@
     "nome": "D56 B0LO E TORTA ROMA MEDIA B BRANCA",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": 93.0
+    "estoque": 89.0
   },
   {
     "codigo": "464",
@@ -1565,7 +1565,7 @@
     "nome": "DETERGENTE SUPREMA  NEUTRO 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 35.0
+    "estoque": 32.0
   },
   {
     "codigo": "562",
@@ -1579,7 +1579,7 @@
     "nome": "AGUA SANITARIA SUPREMA 2L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.99,
-    "estoque": 7.0
+    "estoque": 5.0
   },
   {
     "codigo": "564",
@@ -1831,7 +1831,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 7L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 39.0
+    "estoque": 38.0
   },
   {
     "codigo": "638",
@@ -1880,7 +1880,7 @@
     "nome": "ASSADEIRA DE ALUMINIO RETANGULAR PRA VIAGEM 4L",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 36.0
+    "estoque": 33.0
   },
   {
     "codigo": "656",
@@ -2265,14 +2265,14 @@
     "nome": "KIT GARFO E FACA MASTER C/25  PRAFESTA",
     "categoria": "DESCARTAVEIS",
     "preco": 19.99,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "785",
     "nome": "LIMPA CERAMICAS E AZULEJOS AZULIM LAVANDA 1L START",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 10.5,
-    "estoque": 54.0
+    "estoque": 53.0
   },
   {
     "codigo": "789",
@@ -2419,7 +2419,7 @@
     "nome": "G32MB BAIXA TORTA MINI 750G GALV.",
     "categoria": "DESCARTAVEIS",
     "preco": 1.99,
-    "estoque": 91.0
+    "estoque": 89.0
   },
   {
     "codigo": "831",
@@ -2643,7 +2643,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 50ML C/100UN TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 4.5,
-    "estoque": 38.0
+    "estoque": 37.0
   },
   {
     "codigo": "904",
@@ -3056,7 +3056,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/50UN",
     "categoria": "SACO LIXO",
     "preco": 38.5,
-    "estoque": 95.0
+    "estoque": 94.0
   },
   {
     "codigo": "1042",
@@ -3119,14 +3119,14 @@
     "nome": "SACO P/ LIXO PRETO P6 40L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 5.99,
-    "estoque": 19.0
+    "estoque": 17.0
   },
   {
     "codigo": "1052",
     "nome": "SACO P/ LIXO PRETO P8 60L C/10UN",
     "categoria": "SACO LIXO",
     "preco": 8.99,
-    "estoque": 251.0
+    "estoque": 250.0
   },
   {
     "codigo": "1053",
@@ -3931,7 +3931,7 @@
     "nome": "BORRIFADOR UNILUK 500ML C/ BICO ABRE-FECH",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.99,
-    "estoque": -21.0
+    "estoque": -22.0
   },
   {
     "codigo": "1463",
@@ -4351,7 +4351,7 @@
     "nome": "ASSADEIRA DE ALUMINIO OVAL 4L PRA VIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 27.0
+    "estoque": 26.0
   },
   {
     "codigo": "1755",
@@ -4365,14 +4365,14 @@
     "nome": "CANUDO BIO 8x210MM P/ MILKE SHAKE C/100UN IT´S BIO",
     "categoria": "DESCARTAVEIS",
     "preco": 17.5,
-    "estoque": 52.0
+    "estoque": 51.0
   },
   {
     "codigo": "1770",
     "nome": "CANUDO BIO FLEXIVEL 5,8MM C/100UN EM SACHE COPAC",
     "categoria": "DESCARTAVEIS",
     "preco": 11.5,
-    "estoque": 46.0
+    "estoque": 44.0
   },
   {
     "codigo": "1771",
@@ -4393,7 +4393,7 @@
     "nome": "TAÇA CHAMPAGNE CRISTAL 150ML C/2UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 3.5,
-    "estoque": -30.0
+    "estoque": -33.0
   },
   {
     "codigo": "1776",
@@ -4414,7 +4414,7 @@
     "nome": "COPO 300ML CRISTAL C/10UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 7.5,
-    "estoque": 103.0
+    "estoque": 101.0
   },
   {
     "codigo": "1779",
@@ -4841,7 +4841,7 @@
     "nome": "TAMPA PARA ASSADEIRA RET.  4L PRA VIAGENS",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 81.0
+    "estoque": 80.0
   },
   {
     "codigo": "2067",
@@ -4911,14 +4911,14 @@
     "nome": "FOLHA DE ALUMINIO 30X4M PRAVIAGEM",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 70.0
+    "estoque": 69.0
   },
   {
     "codigo": "2094",
     "nome": "SACO SOS P PARDO C/50UN 17X10X24 PLUMA",
     "categoria": "Embalagem",
     "preco": 24.0,
-    "estoque": 60.0
+    "estoque": 59.0
   },
   {
     "codigo": "2095",
@@ -4939,7 +4939,7 @@
     "nome": "SACO SOS G PARDO PLUMA C/50UN",
     "categoria": "Embalagem",
     "preco": 47.0,
-    "estoque": 56.0
+    "estoque": 55.0
   },
   {
     "codigo": "2101",
@@ -5065,7 +5065,7 @@
     "nome": "BLISTER PARA DOCES C/25UN DUOPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": -5.0
+    "estoque": -6.0
   },
   {
     "codigo": "2194",
@@ -5156,7 +5156,7 @@
     "nome": "BORRIFADOR 400ML CORDINJET",
     "categoria": "UTENSILIOS",
     "preco": 7.99,
-    "estoque": -1.0
+    "estoque": -2.0
   },
   {
     "codigo": "2306",
@@ -5674,7 +5674,7 @@
     "nome": "GARFO REFEICAO BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 0.0
+    "estoque": -1.0
   },
   {
     "codigo": "2789",
@@ -5702,7 +5702,7 @@
     "nome": "G37MB TORTA PEQUENA BAIXA 1KG",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 9.0
+    "estoque": 6.0
   },
   {
     "codigo": "2815",
@@ -6003,14 +6003,14 @@
     "nome": "PRATO QUADRADO 150MM BRANCO C/10UN",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 7.99,
-    "estoque": 28.0
+    "estoque": 26.0
   },
   {
     "codigo": "2939",
     "nome": "PRATO QUADRADO 150MM CRISTAL C/10UN",
     "categoria": "DESCARTAVEIS",
     "preco": 7.99,
-    "estoque": 140.0
+    "estoque": 137.0
   },
   {
     "codigo": "2954",
@@ -6290,7 +6290,7 @@
     "nome": "SACO PLASTICO PE C/100UN P/GELAO 05X24X02",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": 193.0
+    "estoque": 191.0
   },
   {
     "codigo": "3072",
@@ -6311,7 +6311,7 @@
     "nome": "KIT POTE E TAMPA RET. 750ML C/12UN GOUR MAX",
     "categoria": "DESCARTAVEIS",
     "preco": 21.5,
-    "estoque": 9.0
+    "estoque": 8.0
   },
   {
     "codigo": "3078",
@@ -6969,7 +6969,7 @@
     "nome": "LIMPADOR CONCENTRADO VANILLA GOLD 120ML SANOL",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.99,
-    "estoque": 29.0
+    "estoque": 28.0
   },
   {
     "codigo": "3984",
@@ -7039,7 +7039,7 @@
     "nome": "FORMA DESCARTAVEL QUADRADA  AIRFRYER C/50UN 16CM",
     "categoria": "UTENSILIOS",
     "preco": 12.5,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "4000",
@@ -7480,7 +7480,7 @@
     "nome": "FOLHA DE ALUMINIO  30X7,5M  PRAVIAGEM",
     "categoria": "DESCARTAVEIS",
     "preco": 7.5,
-    "estoque": 71.0
+    "estoque": 70.0
   },
   {
     "codigo": "6398",
@@ -7634,7 +7634,7 @@
     "nome": "PALITO DENTAL C/200UN FIAT LUX",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 2.25,
-    "estoque": 21.0
+    "estoque": 19.0
   },
   {
     "codigo": "7012",
@@ -7907,7 +7907,7 @@
     "nome": "SACO P/LIXO 20L PRETO P5 C/50UN",
     "categoria": "SACO LIXO",
     "preco": 17.0,
-    "estoque": 21.0
+    "estoque": 20.0
   },
   {
     "codigo": "7891",
@@ -7998,7 +7998,7 @@
     "nome": "DIFUSOR DE AROMAS LAVANDA 250ML SENALAR",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 18.0,
-    "estoque": 31.0
+    "estoque": 30.0
   },
   {
     "codigo": "7906",
@@ -8110,7 +8110,7 @@
     "nome": "PENEIRA DE INOX  18CM TINGS",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 11.99,
-    "estoque": -2.0
+    "estoque": -3.0
   },
   {
     "codigo": "7975",
@@ -8418,7 +8418,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 300ML C/100UN ULTRA PP",
     "categoria": "DESCARTAVEIS",
     "preco": 13.99,
-    "estoque": 117.0
+    "estoque": 116.0
   },
   {
     "codigo": "9039",
@@ -8628,7 +8628,7 @@
     "nome": "SACOS PLASTICO PEBD 25X35X0,06 200G HELVIPACK",
     "categoria": "Embalagem",
     "preco": 10.0,
-    "estoque": -31.0
+    "estoque": -32.0
   },
   {
     "codigo": "10887",
@@ -8684,7 +8684,7 @@
     "nome": "LIMPA AZULEJO  SEM CABO SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.5,
-    "estoque": 80.0
+    "estoque": 79.0
   },
   {
     "codigo": "11682",
@@ -8810,7 +8810,7 @@
     "nome": "SACO ZIP 20X30 C/20UN ARMAZEM",
     "categoria": "DESCARTAVEIS",
     "preco": 13.5,
-    "estoque": 60.0
+    "estoque": 59.0
   },
   {
     "codigo": "20021",
@@ -8950,7 +8950,7 @@
     "nome": "PRATO QUADRADO GR. 210MM CRISTAL C/10UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 14.99,
-    "estoque": 58.0
+    "estoque": 55.0
   },
   {
     "codigo": "29817",
@@ -9118,7 +9118,7 @@
     "nome": "MOP ABRASIVO REFIL ALKLIN 1UN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 12.99,
-    "estoque": 111.0
+    "estoque": 110.0
   },
   {
     "codigo": "31664",
@@ -9671,7 +9671,7 @@
     "nome": "PALITO ESPETO TALGE 25CM BAMBU C/50",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 4.0,
-    "estoque": 3.0
+    "estoque": 2.0
   },
   {
     "codigo": "79322",
