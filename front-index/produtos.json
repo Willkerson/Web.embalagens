@@ -382,7 +382,7 @@
     "nome": "COLHER SOFT BRANCA C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 110.0
+    "estoque": 109.0
   },
   {
     "codigo": "168",
@@ -753,14 +753,14 @@
     "nome": "ESPONJA MAGICA LIMP. PESADO MAXCLEAN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 3.5,
-    "estoque": 4.0
+    "estoque": 3.0
   },
   {
     "codigo": "331",
     "nome": "ESPONJA MAGICA LIMPEZA 3 PEÇAS MAXCLEAN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 7.5,
-    "estoque": -2.0
+    "estoque": -3.0
   },
   {
     "codigo": "332",
@@ -844,7 +844,7 @@
     "nome": "ESPONJA LIMPEZA C/DISPENSER  TOP HOUSE",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 9.99,
-    "estoque": -1.0
+    "estoque": -2.0
   },
   {
     "codigo": "348",
@@ -1285,7 +1285,7 @@
     "nome": "COLHER SOBREMESA CRISTAL C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 3.99,
-    "estoque": 106.0
+    "estoque": 105.0
   },
   {
     "codigo": "459",
@@ -2622,7 +2622,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 180ML C/100UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 270.0
+    "estoque": 267.0
   },
   {
     "codigo": "897",
@@ -2650,7 +2650,7 @@
     "nome": "GUARDANAPO 30X31CM C/50UN LUXO PLUMA",
     "categoria": "DESCARTAVEIS",
     "preco": 3.9,
-    "estoque": 96.0
+    "estoque": 95.0
   },
   {
     "codigo": "901",
@@ -2748,7 +2748,7 @@
     "nome": "B184 MAMITEX DE ALUMINIO 1500ML C/10UN PRAV.",
     "categoria": "DESCARTAVEIS",
     "preco": 20.99,
-    "estoque": 17.0
+    "estoque": 16.0
   },
   {
     "codigo": "917",
@@ -3476,7 +3476,7 @@
     "nome": "MARMITEX DE ISOPOR 1100ML C/10UN  TOTALPLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 97.0
+    "estoque": 96.0
   },
   {
     "codigo": "1187",
@@ -3973,7 +3973,7 @@
     "nome": "POTE 100ML C/100UN COPOMAIS",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 16.0
+    "estoque": 14.0
   },
   {
     "codigo": "1465",
@@ -4106,7 +4106,7 @@
     "nome": "PANO DE PRATO BRANCO/ESTAMPADO TATI/NACIONAL 66X38CM",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 4.99,
-    "estoque": 160.0
+    "estoque": 158.0
   },
   {
     "codigo": "1530",
@@ -4141,7 +4141,7 @@
     "nome": "PRATO BRANCO RASO 15CM C/10UN TOTAL PLAST",
     "categoria": "DESCARTAVEIS",
     "preco": 2.5,
-    "estoque": 39.0
+    "estoque": 34.0
   },
   {
     "codigo": "1548",
@@ -4386,7 +4386,7 @@
     "nome": "ASSADEIRA DE ALUMINIO RETANGULAR 3L MELLO",
     "categoria": "DESCARTAVEIS",
     "preco": 6.5,
-    "estoque": 40.0
+    "estoque": 39.0
   },
   {
     "codigo": "1753",
@@ -4456,7 +4456,7 @@
     "nome": "COPO 300ML CRISTAL C/10UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 7.5,
-    "estoque": 92.0
+    "estoque": 88.0
   },
   {
     "codigo": "1779",
@@ -4505,7 +4505,7 @@
     "nome": "PRATO  ISOPOR BPR-23 C/25UN BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 13.99,
-    "estoque": 120.0
+    "estoque": 118.0
   },
   {
     "codigo": "1813",
@@ -4582,7 +4582,7 @@
     "nome": "SACO PARA GELADINHO PEQ. C/100UN 4X24X0,02",
     "categoria": "DESCARTAVEIS",
     "preco": 4.0,
-    "estoque": 157.0
+    "estoque": 156.0
   },
   {
     "codigo": "1889",
@@ -4911,7 +4911,7 @@
     "nome": "TAMPA PARA COPO 100/150/180 E 200ML C/100UN COPOMAIS",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": 26.0
+    "estoque": 23.0
   },
   {
     "codigo": "2075",
@@ -4953,7 +4953,7 @@
     "nome": "FOLHA DE ALUMINIO 30X4M PRAVIAGEM",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 67.0
+    "estoque": 66.0
   },
   {
     "codigo": "2094",
@@ -5716,7 +5716,7 @@
     "nome": "GARFO REFEICAO BRANCO C/50UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 8.99,
-    "estoque": -11.0
+    "estoque": -13.0
   },
   {
     "codigo": "2789",
@@ -5744,7 +5744,7 @@
     "nome": "G37MB TORTA PEQUENA BAIXA 1KG",
     "categoria": "Embalagem",
     "preco": 4.5,
-    "estoque": 4.0
+    "estoque": 3.0
   },
   {
     "codigo": "2815",
@@ -5996,7 +5996,7 @@
     "nome": "PRATO QUADRADO GR.210MM BRANCO C10UN ELITE",
     "categoria": "DESCARTAVEIS",
     "preco": 14.99,
-    "estoque": -18.0
+    "estoque": -22.0
   },
   {
     "codigo": "2924",
@@ -6045,7 +6045,7 @@
     "nome": "PRATO QUADRADO 150MM BRANCO C/10UN",
     "categoria": "ALIMENTO/GENERO ALIMENTICIO",
     "preco": 7.99,
-    "estoque": 23.0
+    "estoque": 20.0
   },
   {
     "codigo": "2939",
@@ -6164,7 +6164,7 @@
     "nome": "COPO DESCARTAVEL 180ML PS C/100UN FASTCUP",
     "categoria": "DESCARTAVEIS",
     "preco": 6.99,
-    "estoque": 325.0
+    "estoque": 323.0
   },
   {
     "codigo": "2995",
@@ -6437,7 +6437,7 @@
     "nome": "POTE E TAMPA REDONDO 500ML C/TAMPA C/24UN DANUBIO",
     "categoria": "DESCARTAVEIS",
     "preco": 23.99,
-    "estoque": 8.0
+    "estoque": 6.0
   },
   {
     "codigo": "3119",
@@ -7102,7 +7102,7 @@
     "nome": "FILM DE PVC 30MTS  28X30M TECKFIM",
     "categoria": "Embalagem",
     "preco": 6.5,
-    "estoque": 61.0
+    "estoque": 60.0
   },
   {
     "codigo": "4003",
@@ -7844,7 +7844,7 @@
     "nome": "MARMITEX DE ISOPOR 500ML C/10UN COPOBRAS",
     "categoria": "DESCARTAVEIS",
     "preco": 5.0,
-    "estoque": 1.0
+    "estoque": -1.0
   },
   {
     "codigo": "7515",
@@ -8467,7 +8467,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 300ML C/100UN ULTRA PP",
     "categoria": "DESCARTAVEIS",
     "preco": 13.99,
-    "estoque": 112.0
+    "estoque": 111.0
   },
   {
     "codigo": "9039",
@@ -9062,7 +9062,7 @@
     "nome": "ODORIZADOR DE TECIDOS LAVANDA 500ML",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 18.99,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "31419",
@@ -10700,7 +10700,7 @@
     "nome": "GUARUFILME BOBINA PVC  RES 28CMX15M",
     "categoria": "Embalagem",
     "preco": 5.8,
-    "estoque": 5.0
+    "estoque": 4.0
   },
   {
     "codigo": "7893595170103",
