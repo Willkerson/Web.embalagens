@@ -669,7 +669,7 @@
     "nome": "SUPER PANAO AZUL 60X90CM ALKLIN",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 5.75,
-    "estoque": 83.0
+    "estoque": 82.0
   },
   {
     "codigo": "308",
@@ -3084,7 +3084,7 @@
     "nome": "SACO P/ LIXO PRETO P8 60L C/50UN",
     "categoria": "SACO LIXO",
     "preco": 38.5,
-    "estoque": 87.0
+    "estoque": 86.0
   },
   {
     "codigo": "1042",
@@ -3413,7 +3413,7 @@
     "nome": "FITA ADESIVA POLIPROPILENO TRANSPARENTE 48MMX40M TECTAPE",
     "categoria": "PAPELARIA",
     "preco": 4.99,
-    "estoque": 48.0
+    "estoque": 47.0
   },
   {
     "codigo": "1168",
@@ -3672,7 +3672,7 @@
     "nome": "TOP LIXO PIA E BANHEIRO BRANCO C/40UN PACK LIXO",
     "categoria": "SACO LIXO",
     "preco": 7.99,
-    "estoque": 123.0
+    "estoque": 121.0
   },
   {
     "codigo": "1315",
@@ -4869,7 +4869,7 @@
     "nome": "TOUCAS DESCARTAVEIS C/100UN 45X50CM BOMPACK",
     "categoria": "DESCARTAVEIS",
     "preco": 13.5,
-    "estoque": 25.0
+    "estoque": 24.0
   },
   {
     "codigo": "2064",
@@ -5331,7 +5331,7 @@
     "nome": "MAGICO REMOVEDOR DE SUJEIRA PESADA 2L",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 38.0,
-    "estoque": 2.0
+    "estoque": 1.0
   },
   {
     "codigo": "2400",
@@ -6073,7 +6073,7 @@
     "nome": "CAIXA ONDULADO N04 50X40X35 NIAGRA",
     "categoria": "Embalagem",
     "preco": 16.99,
-    "estoque": -15.0
+    "estoque": -16.0
   },
   {
     "codigo": "2958",
@@ -8467,7 +8467,7 @@
     "nome": "COPO DESCARTAVEL TRANSPARENTE 300ML C/100UN ULTRA PP",
     "categoria": "DESCARTAVEIS",
     "preco": 13.99,
-    "estoque": 111.0
+    "estoque": 110.0
   },
   {
     "codigo": "9039",
@@ -8740,7 +8740,7 @@
     "nome": "LIMPA AZULEJO  SEM CABO SANCHES",
     "categoria": "PRODUTO DE LIMPEZA",
     "preco": 8.5,
-    "estoque": 79.0
+    "estoque": 78.0
   },
   {
     "codigo": "11682",
@@ -8754,7 +8754,7 @@
     "nome": "MARMITEX DE ISOPOR N8 750ML  C/50UN BOM APETITE",
     "categoria": "DESCARTAVEIS",
     "preco": 30.75,
-    "estoque": 1.0
+    "estoque": 0.0
   },
   {
     "codigo": "12345",
